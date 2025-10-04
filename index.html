@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WGW</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <button class="menu-toggle">Menú</button>
+      <ul class="menu-items">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#propiedades">Propiedades</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Bienvenidos a la empresa WGW</h1>
+      <p>Te damos la bienvenida</p>
+    </section>
+
+    <section>
+      <h2>Información de la empresa</h2>
+      <p>
+        En WGW nos dedicamos a ofrecer soluciones inmobiliarias pensadas para la comodidad, seguridad y satisfacción de nuestros clientes. Nuestra empresa nace con el propósito de facilitar el acceso a viviendas de calidad, adaptadas a diferentes estilos de vida y presupuestos. Creemos que cada persona merece un espacio donde sentirse pleno, y trabajamos día a día para hacerlo posible.
+      </p>
+
+      <h3>Servicios</h3>
+      <p>
+        Contamos con una amplia variedad de propiedades en venta, cuidadosamente seleccionadas para cubrir distintas necesidades: desde casas familiares espaciosas hasta opciones más compactas y funcionales. Nuestro catálogo incluye viviendas en zonas tranquilas, con acceso a servicios esenciales y entornos agradables para vivir.<br><br>
+        Además, ofrecemos asesoría personalizada en la construcción de viviendas previamente planificadas. Si ya tienes un diseño o idea en mente, nuestro equipo puede ayudarte a convertirlo en realidad, guiándote en cada etapa del proceso: desde la elección del terreno hasta los acabados finales. Nos aseguramos de que cada proyecto cumpla con altos estándares de calidad, eficiencia y estética.<br><br>
+        Nuestro compromiso es acompañarte en todo momento, brindando atención cercana, respuestas claras y soluciones prácticas. En WGW, tu bienestar es nuestra prioridad.
+      </p>
+    </section>
+
+    <section id="propiedades">
+      <h2>Propiedades destacadas</h2>
+      <div class="propiedades-grid">
+
+        <div class="propiedades-card">
+          <img src="img/download.webp" alt="Primera casa" width="150" height="150">
+          <h3>Primera casa</h3>
+          <p>Esta casa es muy espaciosa, ya que tiene diferentes cuartos.</p>
+          <p class="estason">Nunca te quejarás del espacio.</p>
+          <button onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Más información</button>
+          <p class="info" style="display:none;">
+             Casa El Encino
+- Ubicación: Zona 3, Chimaltenango, Guatemala
+- Precio: Q895,000
+- Descripción: Esta propiedad de dos niveles cuenta con 4 habitaciones, 3 baños completos, sala familiar, cocina equipada y jardín trasero con área de churrasquera. Está ubicada en una zona residencial tranquila, cerca de colegios y supermercados. Ideal para familias que buscan comodidad y seguridad.
+
+          </p>
+        </div>
+
+        <div class="propiedades-card">
+          <img src="img/image.png" alt="Segunda casa" width="170" height="150">
+          <h3>Segunda casa</h3>
+          <p>Esta es una bonita opción, ya que es una propiedad muy hermosa.</p>
+          <p class="estason">Comodidad total.</p>
+          <button onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Más información</button>
+          <p class="info" style="display:none;">
+             Villa Las Nubes
+- Ubicación: San Lucas Sacatepéquez, Guatemala
+- Precio: Q1,450,000
+- Descripción: Moderna casa estilo minimalista con vista panorámica a los volcanes. Tiene 3 habitaciones, 2 baños, cocina abierta con isla, terraza amplia y parqueo para 2 vehículos. El condominio ofrece seguridad 24/7, senderos ecológicos y área social. Perfecta para quienes valoran la naturaleza y el diseño contemporáneo.
+
+          </p>
+        </div>
+
+        <div class="propiedades-card">
+          <img src="img/OIP.jpg" alt="Tercera casa" width="180" height="180">
+          <h3>Tercera casa</h3>
+          <p>Esta propiedad es hermosa, con calles muy tranquilas y vecinos agradables. Cuenta con bastante seguridad.</p>
+          <p class="estason">Estas son las propiedades que tenemos en venta.</p>
+          <button onclick="this.nextElementSibling.style.display = this.nextElementSibling.style.display === 'block' ? 'none' : 'block'">Más información</button>
+          <p class="info" style="display:none;">
+            Residencia Los Laureles
+- Ubicación: Antigua Guatemala, Sacatepéquez
+- Precio: Q2,300,000
+- Descripción: Elegante casa colonial restaurada, con 5 habitaciones, patio central con fuente, techos de madera, cocina tradicional y detalles artesanales. A solo 5 minutos del parque central, esta propiedad combina historia, lujo y ubicación privilegiada. Ideal para vivienda o inversión turística.
+
+          </p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Premium Homes. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.menu-items');
+
+    toggle.addEventListener('click', () => {
+      menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+    });
+  </script>
+</body>
+</html>
+</html>
